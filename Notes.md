@@ -14,6 +14,7 @@ read from commandline
 
 pack command, send to server, server unpack and send back
 
+        test
 
 Server
 
