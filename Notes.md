@@ -5,7 +5,7 @@ server run infinitely and listen on a TCP socket
 
 protocol sends
 
-cat, dog, bear
+cat, dog, bear as "commands"
 
 
 client can start and wait on commands
@@ -34,6 +34,8 @@ Protocol
         How is json formatted?
     What data do I need to send?
 
+    How do I read and write Python json?
+
 Client
 
     How do I run the client?
@@ -41,4 +43,5 @@ Client
     How do I accept input from user?
     How do I send data?
     How do I receive data back?
+    How do I validate data?
 	
