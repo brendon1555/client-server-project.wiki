@@ -17,10 +17,10 @@ pack command, send to server, server unpack and send back
 
 Server
 
-    How do I open a socket?
-    How do I listen on socket?
-    How do I run the server?
-    How do I keep the server running?
+    -How do I open a socket?
+    -How do I listen on socket?
+    -How do I run the server?
+    -How do I keep the server running?
     How do I stop the server?
     How do I receive data?
     How do I validate data?
