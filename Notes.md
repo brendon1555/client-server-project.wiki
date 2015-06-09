@@ -23,7 +23,7 @@ Server
     -How do I keep the server running?
     -How do I stop the server?
     -How do I receive data?
-    How do I validate data?
+    -How do I validate data?
     -How do I read the data?
     -How do I send data back?
 
@@ -43,5 +43,5 @@ Client
     -How do I accept input from user?
     -How do I send data?
     -How do I receive data back?
-    How do I validate data?
+    -How do I validate data?
 	
