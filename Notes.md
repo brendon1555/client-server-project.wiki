@@ -30,7 +30,7 @@ Server
 
 Protocol
 
-    What datatype do I use? - json
+    -What datatype do I use? - json
         -How is json formatted?
     -What data do I need to send?
 
@@ -40,7 +40,7 @@ Client
 
     -How do I run the client?
     -How do I close the client?
-    How do I accept input from user?
+    -How do I accept input from user?
     -How do I send data?
     -How do I receive data back?
     How do I validate data?
