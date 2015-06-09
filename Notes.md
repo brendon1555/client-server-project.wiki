@@ -21,27 +21,27 @@ Server
     -How do I listen on socket?
     -How do I run the server?
     -How do I keep the server running?
-    How do I stop the server?
-    How do I receive data?
+    -How do I stop the server?
+    -How do I receive data?
     How do I validate data?
-    How do I read the data?
-    How do I send data back?
+    -How do I read the data?
+    -How do I send data back?
 
 
 Protocol
 
     What datatype do I use? - json
-        How is json formatted?
-    What data do I need to send?
+        -How is json formatted?
+    -What data do I need to send?
 
-    How do I read and write Python json?
+    -How do I read and write Python json?
 
 Client
 
-    How do I run the client?
-    How do I close the client?
+    -How do I run the client?
+    -How do I close the client?
     How do I accept input from user?
-    How do I send data?
-    How do I receive data back?
+    -How do I send data?
+    -How do I receive data back?
     How do I validate data?
 	
