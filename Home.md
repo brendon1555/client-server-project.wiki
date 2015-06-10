@@ -24,7 +24,7 @@
 
     `json_data = json.loads(data)`
 
-* Check data
+* Check received data against valid data
 
 * Send data
 
