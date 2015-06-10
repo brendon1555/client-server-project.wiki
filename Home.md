@@ -12,23 +12,27 @@
 
     `sock.listen(1)`
 
-* Accept connection
+* loop
 
-    `conn, addr = sock.accept()`
+    * Accept connection
 
-* Receive json data
+        `conn, addr = sock.accept()`
 
-    `data = conn.recv(4096)`
+    * Receive json data
 
-* Unpack json
+        `data = conn.recv(4096)`
 
-    `json_data = json.loads(data)`
+    * Unpack json
 
-* Check received data against valid data
+        `json_data = json.loads(data)`
 
-* Send data
+    * Check received data against valid data
 
-    `conn.sendall(data)`
+    * Send data
+
+        `conn.sendall(data)`
+
+* end loop
 
 * Close connection
 
@@ -44,13 +48,17 @@
 
     `sock.connect(ip_address, port)`
 
-* Send json data to server
+* loop
 
-    `sock.sendall(json_data)`
+    * Send json data to server
 
-* Receive response from server
+        `sock.sendall(json_data)`
 
-    `result = sock.recv(4096)`
+    * Receive response from server
+
+        `result = sock.recv(4096)`
+
+* end loop
 
 * Close socket
 
