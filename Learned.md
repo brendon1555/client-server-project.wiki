@@ -5,3 +5,6 @@
 * writing json
 * send and receive json data
 * use a signal handler
+
+# Issues
+* seems signal handlers can only access global variables
