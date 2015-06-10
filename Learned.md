@@ -1,6 +1,6 @@
 # Things learned
 
-* accept arguments at runtime
+* accept arguments at runtime using argparse
 * open and use a socket
 * writing json
 * send and receive json data
